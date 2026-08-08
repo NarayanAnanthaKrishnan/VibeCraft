@@ -1,0 +1,55 @@
+:root {
+  --bg: #070a13;
+  --bg-soft: #0d1220;
+  --panel: #0f1626;
+  --line: #243250;
+  --ink: #dce6ff;
+  --ink-dim: #8ea3c7;
+  --accent: #3dffa8;
+  --accent-2: #19e3ff;
+  --hot: #ff2e88;
+  --gold: #ffcf5c;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Segoe UI Mono',
+    Consolas, monospace;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(25, 227, 255, 0.16), transparent 60%),
+    radial-gradient(1000px 700px at -10% 110%, rgba(143, 92, 255, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 50% 50%, rgba(61, 255, 168, 0.05), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+::selection {
+  background: rgba(61, 255, 168, 0.35);
+}
+
+audio::-webkit-media-controls-panel {
+  background: #0c1322;
+}
+
+audio::-webkit-media-controls-play-button,
+audio::-webkit-media-controls-mute-button {
+  filter: hue-rotate(120deg) saturate(2);
+}
